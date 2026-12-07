@@ -24,6 +24,7 @@ class DrupalEnvLandoCommands extends DrupalEnvCommandsBase
      * Run this to kick off once.
      *
      * @command drupal-env-lando:enable-scaffold
+     * @hidden
      */
     public function enableScaffoldCommand(SymfonyStyle $io): void
     {
